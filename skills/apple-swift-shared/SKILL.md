@@ -5,6 +5,9 @@ description: This skill should be used when building or changing a native macOS 
 
 # Native Mac app for Home Assistant, shared with tvOS
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 A SwiftUI Mac app that talks to Home Assistant over its WebSocket API, built as a plain Swift package (no Xcode
 project), plus the way its non-UI files are compiled into an Apple TV app as well. The Apple TV's own screens, remote
 handling, video and install steps are in the `appletv-app` skill; this skill covers only what the two share.

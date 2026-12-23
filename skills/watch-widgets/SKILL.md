@@ -5,6 +5,9 @@ description: This skill should be used when adding or changing iOS home-screen o
 
 # Apple Watch, widgets and App Intents for an Expo Home Assistant app
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 The phone app is Expo / React Native. Everything Apple-native beside it is a Swift target under `targets/`, generated
 into `ios/` at prebuild by `@bacons/apple-targets`. Widgets, complications, intents and the watch app each talk to
 Home Assistant themselves over REST, using a login the phone app hands them.

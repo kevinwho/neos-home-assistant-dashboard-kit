@@ -5,6 +5,9 @@ description: This skill should be used first, when someone wants to build their 
 
 # Start here: connect, inventory, recommend, tailor
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 Every house is different, so the kit doesn't hand out a fixed app. It connects to the house, learns what's there,
 and builds for it one confirmed step at a time. Four steps, in order; don't build anything until the person has seen
 the report and picked what they want.

@@ -1,5 +1,8 @@
 # Mockups first
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../../HERMES.md](../../../HERMES.md).
+
+
 **Nothing visible gets built until its mockup has been made and the owner has approved it.** This is a gate, not a
 suggestion: no screen, card, component or restyle on any surface, and none of the Home Assistant work that exists
 only to feed it, before the owner has looked at a mockup and said yes to one.

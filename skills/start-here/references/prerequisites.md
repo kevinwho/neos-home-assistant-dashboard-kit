@@ -1,5 +1,8 @@
 # What each person sets up themselves
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../../HERMES.md](../../../HERMES.md).
+
+
 The kit and Claude can write every line of code, but native apps only reach your devices through accounts and tools
 in your name. Set these up before building a surface; Claude can walk you through each, but can't do the sign-ups.
 

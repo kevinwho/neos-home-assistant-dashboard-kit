@@ -1,5 +1,8 @@
 # Connecting Claude Code to Home Assistant with ha-mcp
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../../HERMES.md](../../../HERMES.md).
+
+
 ha-mcp (github.com/homeassistant-ai/ha-mcp) exposes ~90 tools: states, registries, integrations, automations,
 scripts, helpers, dashboards, add-ons, energy, history, logs. Claude Code loads them on demand, so the large catalog
 costs nothing until used. Check the project's README for the current install steps before following these; it moves

@@ -5,6 +5,9 @@ description: This skill should be used when building or changing an Expo / React
 
 # Expo phone and tablet app for Home Assistant
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 One Expo app, three kinds of device: iPhones, Android phones, and an Android tablet on a dock that acts as a wall
 panel. There's no backend of its own. Home Assistant is the backend.
 

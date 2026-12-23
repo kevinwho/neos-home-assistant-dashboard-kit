@@ -10,6 +10,15 @@ real app, written for your house, looking exactly the way you want.
 
 <a href="https://buymeacoffee.com/distinctperspective"><img src="docs/buymeacoffee-qr.png" width="140" alt="QR code for buymeacoffee.com/distinctperspective"></a>
 
+## Run it with Hermes Agent (this fork)
+
+This fork adapts the kit for **Hermes Agent** as the driving agent; everything agent-specific is collected in
+**[HERMES.md](HERMES.md)**: the Home Assistant channel (native REST/WS with a long-lived token — proven on this
+house's instance — or ha-mcp registered as a Hermes MCP server), mockups via the Hermes preview pane instead of
+Google Stitch / Claude Code artifacts, and skill installation via `scripts/hermes_install.py` instead of
+`/plugin`. The 12 skills are unchanged upstream markdown and load into Hermes' skill system as-is. The Claude
+Code path (plugin manifest, `templates/CLAUDE.md`) still works from this fork too.
+
 ## What this is, and what it is not
 
 **This is not a Home Assistant plugin.** It isn't an add-on, an integration, a HACS card, a theme or a Lovelace

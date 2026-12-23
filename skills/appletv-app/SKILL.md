@@ -5,6 +5,9 @@ description: This skill should be used when building or changing a native tvOS (
 
 # Apple TV app for Home Assistant
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 A SwiftUI tvOS app that turns a TV into a house dashboard: cameras live, status underneath, swipe between pages, act with
 confirmation. Display only: every fact comes from Home Assistant (see the `ha-backend` skill); the TV formats and calls
 services.

@@ -1,5 +1,8 @@
 # Design conventions
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../../HERMES.md](../../../HERMES.md).
+
+
 These hold on every front end (phone, tablet, Mac, watch, widgets, the 3D plan's labels). Formatting may differ per
 platform; facts and rules may not. How screens move, load and confirm actions is in `ui-behavior.md`.
 

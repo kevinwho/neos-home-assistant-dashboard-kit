@@ -5,6 +5,9 @@ description: This skill should be used when building or restyling any screen, ca
 
 # Design language: one dark, quiet look on every surface
 
+> **Hermes Agent fork:** driving with Hermes Agent instead of Claude Code? Channel, MCP, mockup and install steps differ — see [../../HERMES.md](../../HERMES.md).
+
+
 The apps were redesigned after the Tesla app (phone and iPad): its near-black ground, flat rows, plain titles, big
 thin numbers and small caps labels, with the colors sampled from screenshots. The same tokens and components then
 went to the phone, the Android tablet's night layout, the Mac app, the Apple TV and the widgets, so someone who learns
