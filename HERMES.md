@@ -32,9 +32,12 @@ No MCP needed. Hermes already has a working pattern (skill `home-assistant-api-p
   (`config/entity_registry/list`, `config/area_registry/list`, `config/device_registry/list`,
   `config_entries/get`, `homeassistant/*`, custom-integration commands like `neonplan3d/building/save`).
 - Proven inventory scale on this instance (2026-12-23): 19 areas, 131 devices, 1168 entities, 75 domains.
-  That covers everything `start-here`'s read-only inventory needs — run it through WS registries instead of
-  ha-mcp tool calls. Check `skills/start-here/scripts/` first: if the inventory scripts shell out to ha-mcp
-  tool names, re-run their equivalents as WS calls (same data, same read-only guarantee).
+  That covers everything `start-here`'s read-only inventory needs. The kit's own inventory pipeline is
+  agent-agnostic and works as-is (verified 2026-12-23): `skills/start-here/scripts/collect.sh url
+  ws://192.168.1.100:8123/api/websocket` with the LLAT in the `HA_TOKEN` environment variable (get/list-only WS
+  commands via `ha-backend/scripts/ha_ws.py`; writes `~/.ha-dashboard-kit/inventory.raw.jsonl`), then
+  `analyze.py` (local-only; catalog.json rules → `report.md` + draft `config.local.yaml`) and `drift_check.py`
+  (reads app sources only). **No ha-mcp needed for any of the three.**
 
 ### 2. ha-mcp as a Hermes MCP server (optional — the kit's exact tool surface)
 
